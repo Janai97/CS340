@@ -16,9 +16,11 @@ A Python application utilizing PyMongo to perform secure CRUD operations and adv
 1. Clone the repository:
    ```bash
    git clone [https://github.com/Janai97/Your-Repo-Name.git](https://github.com/Janai97/Your-Repo-Name.git)
----------------------------------------------------------------------------------------------------------------
-## 1. Install dependencies for backend and frontend
-npm install
 
-## 2. Run the application
-npm start
+2. Install dependencies for backend and frontend
+   ```bash
+   npm install
+
+3. Run the application
+   ```bash
+   npm start
