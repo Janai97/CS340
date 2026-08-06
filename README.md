@@ -19,8 +19,8 @@ A Python application utilizing PyMongo to perform secure CRUD operations and adv
 
 2. Install dependencies for backend and frontend
    ```bash
-   npm install
+   pip install pymongo
 
 3. Run the application
    ```bash
-   npm start
+   python main.py
